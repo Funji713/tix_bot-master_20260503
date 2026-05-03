@@ -1,0 +1,6 @@
+1. setup.bat
+2. install_tesseract.bat
+3. settings.bat 設定完就直接按搶票直接按搶票可以不用執行4, 或是要設定完存檔再執行4
+4. run.bat
+
+如有疑問請看使用說明
